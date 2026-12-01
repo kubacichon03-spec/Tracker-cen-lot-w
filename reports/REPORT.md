@@ -1,18 +1,30 @@
 # Raport cen lotów: Polska/Praga → Sri Lanka / Wietnam (powrót do Krakowa)
 
-Ostatnie sprawdzenie: **2026-11-28 08:17** (czas PL) · liczba sprawdzeń: 31 · od 2026-11-14
+Ostatnie sprawdzenie: **2026-12-01 09:29** (czas PL) · liczba sprawdzeń: 32 · od 2026-11-14
 
 ## TOP z ostatniego sprawdzenia
 
 | # | Cena | Trasa | Daty | Linie | Przesiadki |
 |---|---|---|---|---|---|
+| 1 | 2 768 PLN | KRK→CMB | 2027-02-20 ↔ 2027-03-12 (powrót do KRK) | Air Arabia | 1 |
+| 2 | 4 060 PLN | KRK→CMB | 2027-02-20 ↔ 2027-03-12 (powrót do KRK) | flydubai | 1 |
+| 3 | 4 238 PLN | KRK→CMB | 2027-02-20 ↔ 2027-03-12 (powrót do KRK) | Lufthansa, SriLankan | 2 |
 
 ## Najtaniej teraz – osobno dla każdego kraju
+
+**sri_lanka** – najtaniej z Krakowa: 2 768 PLN
+
+| Cena | Trasa | Daty | Linie | Przesiadki |
+|---|---|---|---|---|
+| 2 768 PLN | KRK→CMB | 2027-02-20 ↔ 2027-03-12 (powrót do KRK) | Air Arabia | 1 |
+| 4 060 PLN | KRK→CMB | 2027-02-20 ↔ 2027-03-12 (powrót do KRK) | flydubai | 1 |
+| 4 238 PLN | KRK→CMB | 2027-02-20 ↔ 2027-03-12 (powrót do KRK) | Lufthansa, SriLankan | 2 |
 
 ## 3 najniższe ceny każdego dnia (ostatnie 14 dni, ze wszystkich sprawdzeń)
 
 | Dzień | 1. | 2. | 3. |
 |---|---|---|---|
+| 2026-12-01 | 2 768 PLN KRK→CMB 2027-02-20 | 4 060 PLN KRK→CMB 2027-02-20 | 4 238 PLN KRK→CMB 2027-02-20 |
 | 2026-11-27 | 2 727 PLN KRK→CMB 2027-02-24 | 2 736 PLN KRK→CMB 2027-02-20 | 2 744 PLN KRK→CMB 2027-02-26 |
 | 2026-11-26 | 2 736 PLN KRK→CMB 2027-02-20 | 2 754 PLN KRK→CMB 2027-02-20 | 2 877 PLN KRK→CMB 2027-02-22 |
 | 2026-11-25 | 2 887 PLN KRK→CMB 2027-02-22 | 2 904 PLN KRK→CMB 2027-02-22 | 3 737 PLN KRK→CMB 2027-02-22 |
@@ -31,7 +43,7 @@ Ostatnie sprawdzenie: **2026-11-28 08:17** (czas PL) · liczba sprawdzeń: 31 ·
 
 | Kraj | Wylot | Teraz | Min. widziane | Mediana | Zmiana od 1. sprawdzenia | Z Krakowa teraz |
 |---|---|---|---|---|---|---|
-| sri_lanka | 2027-02-20 ↔ 2027-03-12 | 2 736 PLN | 2 682 PLN | 2 733 PLN | -1 875 (-41%) | 2 736 PLN |
+| sri_lanka | 2027-02-20 ↔ 2027-03-12 | 2 768 PLN | 2 682 PLN | 2 734 PLN | -1 843 (-40%) | 2 768 PLN |
 | sri_lanka | 2027-02-22 ↔ 2027-03-14 | 2 951 PLN | 2 877 PLN | 3 090 PLN | -112 (-4%) | 2 951 PLN |
 | sri_lanka | 2027-02-24 ↔ 2027-03-16 | 2 727 PLN | 2 727 PLN | 2 839 PLN | -17 (-1%) | 2 727 PLN |
 | sri_lanka | 2027-02-26 ↔ 2027-03-18 | 2 744 PLN | 2 739 PLN | 2 964 PLN | -75 (-3%) | 2 744 PLN |
@@ -60,8 +72,9 @@ Ostatnie sprawdzenie: **2026-11-28 08:17** (czas PL) · liczba sprawdzeń: 31 ·
 |---|---|---|
 | 00:00 | +0.2% | 16 |
 | 08:00 | +5.3% | 76 |
+| 09:00 | +1.2% | 1 |
 | 15:00 | +3.8% | 36 |
-| 16:00 | +0.1% | 14 |
+| 16:00 | +0.0% | 14 |
 | 23:00 | +1.0% | 115 |
 
 ## Cena a liczba dni do wylotu
@@ -72,11 +85,13 @@ Ostatnie sprawdzenie: **2026-11-28 08:17** (czas PL) · liczba sprawdzeń: 31 ·
 | 98–104 | 3 514 PLN | 100 |
 | 91–97 | 3 573 PLN | 91 |
 | 84–90 | 3 713 PLN | 38 |
+| 77–83 | 2 768 PLN | 1 |
 
 ## Błędy w ostatnim sprawdzeniu
 
 ```
-wietnam 2027-02-20→2027-03-12: KRK-HAN: Google: blocked; KRK-DAD: Google: blocked; KTW-SGN: pominięte – Google blokuje zapytania; KTW-HAN: pominięte – Google blokuje zapytania; KTW-DAD: pominięte – Google blokuje zapytania; WAW-SGN: pominięte – Google blokuje zapytania; WAW-HAN: pominięte – Google blokuje zapytania; WAW-DAD: pominięte – Google blokuje zapytania; PRG-SGN: pominięte – Google blokuje zapytania; PRG-HAN: pominięte – Google blokuje zapytania; PRG-DAD: pominięte – Google blokuje zapytania
+sri_lanka 2027-02-20→2027-03-12: KTW-CMB: TimeoutError: error sending request for url (https://www.google.com/_/FlightsFrontendUi/data/travel.frontend.flights.FlightsFrontendService/GetShoppingResults?f.sid=6697578230526900010&bl=boq_travel-frontend-flights-ui_20260303.06_p0&hl=pl&gl=US&curr=PLN&soc-app=162&soc-platform=1&soc-device=1&rt=c) > operation timed out; WAW-CMB: TimeoutError: error sending request for url (https://www.google.com/_/FlightsFrontendUi/data/travel.frontend.flights.FlightsFrontendService/GetShoppingResults?f.sid=6697578230526900010&bl=boq_travel-frontend-flights-ui_20260303.06_p0&hl=pl&gl=US&curr=PLN&soc-app=162&soc-platform=1&soc-device=1&rt=c) > operation timed out; PRG-CMB: pominięte – Google blokuje zapytania
+wietnam 2027-02-20→2027-03-12: KRK-SGN: pominięte – Google blokuje zapytania; KRK-HAN: pominięte – Google blokuje zapytania; KRK-DAD: pominięte – Google blokuje zapytania; KTW-SGN: pominięte – Google blokuje zapytania; KTW-HAN: pominięte – Google blokuje zapytania; KTW-DAD: pominięte – Google blokuje zapytania; WAW-SGN: pominięte – Google blokuje zapytania; WAW-HAN: pominięte – Google blokuje zapytania; WAW-DAD: pominięte – Google blokuje zapytania; PRG-SGN: pominięte – Google blokuje zapytania; PRG-HAN: pominięte – Google blokuje zapytania; PRG-DAD: pominięte – Google blokuje zapytania
 sri_lanka 2027-02-22→2027-03-14: KRK-CMB: pominięte – Google blokuje zapytania; KTW-CMB: pominięte – Google blokuje zapytania; WAW-CMB: pominięte – Google blokuje zapytania; PRG-CMB: pominięte – Google blokuje zapytania
 wietnam 2027-02-22→2027-03-14: KRK-SGN: pominięte – Google blokuje zapytania; KRK-HAN: pominięte – Google blokuje zapytania; KRK-DAD: pominięte – Google blokuje zapytania; KTW-SGN: pominięte – Google blokuje zapytania; KTW-HAN: pominięte – Google blokuje zapytania; KTW-DAD: pominięte – Google blokuje zapytania; WAW-SGN: pominięte – Google blokuje zapytania; WAW-HAN: pominięte – Google blokuje zapytania; WAW-DAD: pominięte – Google blokuje zapytania; PRG-SGN: pominięte – Google blokuje zapytania; PRG-HAN: pominięte – Google blokuje zapytania; PRG-DAD: pominięte – Google blokuje zapytania
 sri_lanka 2027-02-24→2027-03-16: KRK-CMB: pominięte – Google blokuje zapytania; KTW-CMB: pominięte – Google blokuje zapytania; WAW-CMB: pominięte – Google blokuje zapytania; PRG-CMB: pominięte – Google blokuje zapytania
