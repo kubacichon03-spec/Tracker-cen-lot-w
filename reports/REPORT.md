@@ -1,38 +1,38 @@
 # Raport cen lotów: Polska/Praga → Sri Lanka / Wietnam (powrót do Krakowa)
 
-Ostatnie sprawdzenie: **2026-12-18 02:27** (czas PL) · liczba sprawdzeń: 68 · od 2026-11-14
+Ostatnie sprawdzenie: **2026-12-18 13:32** (czas PL) · liczba sprawdzeń: 69 · od 2026-11-14
 
 ## TOP z ostatniego sprawdzenia
 
 | # | Cena | Trasa | Daty | Linie | Przesiadki |
 |---|---|---|---|---|---|
-| 1 | 2 993 PLN | KRK→CMB | 2027-02-28 ↔ 2027-03-20 (powrót do KRK) | Air Arabia | 1 |
-| 2 | 2 993 PLN | KRK→CMB | 2027-02-28 ↔ 2027-03-20 (powrót do KRK) | Air Arabia | 1 |
-| 3 | 2 995 PLN | KRK→CMB | 2027-03-05 ↔ 2027-03-25 (powrót do KRK) | Air Arabia | 1 |
+| 1 | 2 980 PLN | KRK→CMB | 2027-03-02 ↔ 2027-03-22 (powrót do KRK) | Air Arabia | 1 |
+| 2 | 2 988 PLN | KRK→CMB | 2027-02-28 ↔ 2027-03-20 (powrót do KRK) | Air Arabia | 1 |
+| 3 | 2 988 PLN | KRK→CMB | 2027-02-28 ↔ 2027-03-20 (powrót do KRK) | Air Arabia | 1 |
 
 ## Najtaniej teraz – osobno dla każdego kraju
 
-**sri_lanka** – najtaniej z Krakowa: 2 993 PLN
+**sri_lanka** – najtaniej z Krakowa: 2 980 PLN
 
 | Cena | Trasa | Daty | Linie | Przesiadki |
 |---|---|---|---|---|
-| 2 993 PLN | KRK→CMB | 2027-02-28 ↔ 2027-03-20 (powrót do KRK) | Air Arabia | 1 |
-| 2 993 PLN | KRK→CMB | 2027-02-28 ↔ 2027-03-20 (powrót do KRK) | Air Arabia | 1 |
-| 2 995 PLN | KRK→CMB | 2027-03-05 ↔ 2027-03-25 (powrót do KRK) | Air Arabia | 1 |
+| 2 980 PLN | KRK→CMB | 2027-03-02 ↔ 2027-03-22 (powrót do KRK) | Air Arabia | 1 |
+| 2 988 PLN | KRK→CMB | 2027-02-28 ↔ 2027-03-20 (powrót do KRK) | Air Arabia | 1 |
+| 2 988 PLN | KRK→CMB | 2027-02-28 ↔ 2027-03-20 (powrót do KRK) | Air Arabia | 1 |
 
-**wietnam** – najtaniej z Krakowa: 3 809 PLN
+**wietnam** – najtaniej z Krakowa: 4 008 PLN
 
 | Cena | Trasa | Daty | Linie | Przesiadki |
 |---|---|---|---|---|
-| 3 809 PLN | KRK→SGN | 2027-03-02 ↔ 2027-03-22 (powrót do KRK) | Emirates, flydubai | 1 |
-| 4 143 PLN | KRK→HAN | 2027-03-02 ↔ 2027-03-22 (powrót do KRK) | Emirates, flydubai | 1 |
-| 4 162 PLN | PRG→HAN | 2027-02-26 ↔ 2027-03-18 (powrót do KRK) | Emirates | 1 |
+| 4 008 PLN | KRK→SGN | 2027-02-24 ↔ 2027-03-16 (powrót do KRK) | Emirates, flydubai | 1 |
+| 4 028 PLN | WAW→SGN | 2027-02-24 ↔ 2027-03-16 (powrót do KRK) | Emirates | 1 |
+| 4 123 PLN | KRK→SGN | 2027-02-26 ↔ 2027-03-18 (powrót do KRK) | Emirates, flydubai | 1 |
 
 ## 3 najniższe ceny każdego dnia (ostatnie 14 dni, ze wszystkich sprawdzeń)
 
 | Dzień | 1. | 2. | 3. |
 |---|---|---|---|
-| 2026-12-18 | 2 993 PLN KRK→CMB 2027-02-28 | 2 993 PLN KRK→CMB 2027-02-28 | 2 995 PLN KRK→CMB 2027-03-05 |
+| 2026-12-18 | 2 980 PLN KRK→CMB 2027-03-02 | 2 988 PLN KRK→CMB 2027-02-28 | 2 988 PLN KRK→CMB 2027-02-28 |
 | 2026-12-17 | 2 824 PLN KRK→CMB 2027-02-20 | 2 931 PLN KRK→CMB 2027-02-26 | 2 948 PLN KRK→CMB 2027-02-26 |
 | 2026-12-16 | 2 954 PLN KRK→CMB 2027-02-26 | 2 972 PLN KRK→CMB 2027-02-26 | 3 011 PLN KRK→CMB 2027-03-04 |
 | 2026-12-15 | 2 809 PLN KRK→CMB 2027-02-20 | 2 929 PLN KRK→CMB 2027-02-26 | 2 947 PLN KRK→CMB 2027-02-26 |
@@ -51,22 +51,22 @@ Ostatnie sprawdzenie: **2026-12-18 02:27** (czas PL) · liczba sprawdzeń: 68 ·
 
 | Kraj | Wylot | Teraz | Min. widziane | Mediana | Zmiana od 1. sprawdzenia | Z Krakowa teraz |
 |---|---|---|---|---|---|---|
-| sri_lanka | 2027-02-20 ↔ 2027-03-12 | 5 300 PLN | 2 682 PLN | 2 772 PLN | +689 (+15%) | — |
-| sri_lanka | 2027-02-22 ↔ 2027-03-14 | 3 063 PLN | 2 877 PLN | 3 119 PLN | +0 (+0%) | 3 063 PLN |
-| sri_lanka | 2027-02-24 ↔ 2027-03-16 | 4 240 PLN | 2 727 PLN | 2 855 PLN | +1 496 (+55%) | — |
-| sri_lanka | 2027-02-26 ↔ 2027-03-18 | 4 586 PLN | 2 739 PLN | 2 862 PLN | +1 767 (+63%) | — |
-| sri_lanka | 2027-02-28 ↔ 2027-03-20 | 2 993 PLN | 2 885 PLN | 2 980 PLN | +108 (+4%) | 2 993 PLN |
-| sri_lanka | 2027-03-02 ↔ 2027-03-22 | 3 812 PLN | 2 910 PLN | 2 960 PLN | +902 (+31%) | — |
-| sri_lanka | 2027-03-04 ↔ 2027-03-24 | 2 999 PLN | 2 874 PLN | 2 954 PLN | -1 209 (-29%) | 2 999 PLN |
+| sri_lanka | 2027-02-20 ↔ 2027-03-12 | 5 156 PLN | 2 682 PLN | 2 772 PLN | +545 (+12%) | — |
+| sri_lanka | 2027-02-22 ↔ 2027-03-14 | 4 195 PLN | 2 877 PLN | 3 119 PLN | +1 132 (+37%) | — |
+| sri_lanka | 2027-02-24 ↔ 2027-03-16 | 4 080 PLN | 2 727 PLN | 2 858 PLN | +1 336 (+49%) | — |
+| sri_lanka | 2027-02-26 ↔ 2027-03-18 | 4 578 PLN | 2 739 PLN | 2 864 PLN | +1 759 (+62%) | — |
+| sri_lanka | 2027-02-28 ↔ 2027-03-20 | 2 988 PLN | 2 885 PLN | 2 988 PLN | +103 (+4%) | 2 988 PLN |
+| sri_lanka | 2027-03-02 ↔ 2027-03-22 | 2 980 PLN | 2 910 PLN | 2 960 PLN | +70 (+2%) | 2 980 PLN |
+| sri_lanka | 2027-03-04 ↔ 2027-03-24 | 3 652 PLN | 2 874 PLN | 2 954 PLN | -556 (-13%) | — |
 | sri_lanka | 2027-03-05 ↔ 2027-03-25 | 2 995 PLN | 2 889 PLN | 2 966 PLN | +106 (+4%) | 2 995 PLN |
-| wietnam | 2027-02-20 ↔ 2027-03-12 | 4 957 PLN | 4 082 PLN | 4 681 PLN | +394 (+9%) | — |
-| wietnam | 2027-02-22 ↔ 2027-03-14 | 4 617 PLN | 3 759 PLN | 4 040 PLN | +579 (+14%) | 4 617 PLN |
-| wietnam | 2027-02-24 ↔ 2027-03-16 | 4 281 PLN | 3 594 PLN | 3 971 PLN | +516 (+14%) | — |
-| wietnam | 2027-02-26 ↔ 2027-03-18 | 4 162 PLN | 4 121 PLN | 4 167 PLN | +28 (+1%) | — |
-| wietnam | 2027-02-28 ↔ 2027-03-20 | 4 665 PLN | 3 798 PLN | 4 162 PLN | +866 (+23%) | 4 747 PLN |
-| wietnam | 2027-03-02 ↔ 2027-03-22 | 3 809 PLN | 3 606 PLN | 3 937 PLN | +10 (+0%) | 3 809 PLN |
-| wietnam | 2027-03-04 ↔ 2027-03-24 | 4 404 PLN | 3 779 PLN | 4 200 PLN | +625 (+17%) | 4 932 PLN |
-| wietnam | 2027-03-05 ↔ 2027-03-25 | 4 303 PLN | 3 894 PLN | 3 912 PLN | +409 (+11%) | — |
+| wietnam | 2027-02-20 ↔ 2027-03-12 | 4 766 PLN | 4 082 PLN | 4 681 PLN | +203 (+4%) | 4 766 PLN |
+| wietnam | 2027-02-22 ↔ 2027-03-14 | 4 542 PLN | 3 759 PLN | 4 043 PLN | +504 (+12%) | 4 617 PLN |
+| wietnam | 2027-02-24 ↔ 2027-03-16 | 4 008 PLN | 3 594 PLN | 3 972 PLN | +243 (+6%) | 4 008 PLN |
+| wietnam | 2027-02-26 ↔ 2027-03-18 | 4 123 PLN | 4 121 PLN | 4 167 PLN | -11 (-0%) | 4 123 PLN |
+| wietnam | 2027-02-28 ↔ 2027-03-20 | 4 347 PLN | 3 798 PLN | 4 163 PLN | +548 (+14%) | 4 385 PLN |
+| wietnam | 2027-03-02 ↔ 2027-03-22 | 8 528 PLN | 3 606 PLN | 3 937 PLN | +4 729 (+124%) | — |
+| wietnam | 2027-03-04 ↔ 2027-03-24 | 4 999 PLN | 3 779 PLN | 4 200 PLN | +1 220 (+32%) | — |
+| wietnam | 2027-03-05 ↔ 2027-03-25 | 4 319 PLN | 3 894 PLN | 3 912 PLN | +425 (+11%) | 4 497 PLN |
 
 ![sri_lanka](trend_sri_lanka.png)
 
@@ -79,12 +79,13 @@ Ostatnie sprawdzenie: **2026-12-18 02:27** (czas PL) · liczba sprawdzeń: 68 ·
 | Godzina (PL) | Odchylenie | Liczba pomiarów |
 |---|---|---|
 | 00:00 | +1.1% | 128 |
-| 02:00 | +18.7% | 15 |
-| 03:00 | +8.8% | 16 |
+| 02:00 | +18.6% | 15 |
+| 03:00 | +8.7% | 16 |
 | 08:00 | +10.1% | 174 |
-| 09:00 | +3.4% | 17 |
-| 15:00 | +4.2% | 52 |
-| 16:00 | +0.6% | 66 |
+| 09:00 | +3.3% | 17 |
+| 13:00 | +27.5% | 15 |
+| 15:00 | +4.1% | 52 |
+| 16:00 | +0.5% | 66 |
 | 17:00 | -1.0% | 18 |
 | 19:00 | +1.8% | 15 |
 | 23:00 | +0.7% | 165 |
@@ -97,6 +98,6 @@ Ostatnie sprawdzenie: **2026-12-18 02:27** (czas PL) · liczba sprawdzeń: 68 ·
 | 98–104 | 3 514 PLN | 100 |
 | 91–97 | 3 559 PLN | 101 |
 | 84–90 | 3 721 PLN | 125 |
-| 77–83 | 3 671 PLN | 162 |
-| 70–76 | 3 777 PLN | 117 |
-| 63–69 | 4 027 PLN | 33 |
+| 77–83 | 3 675 PLN | 163 |
+| 70–76 | 3 825 PLN | 125 |
+| 63–69 | 4 094 PLN | 39 |
