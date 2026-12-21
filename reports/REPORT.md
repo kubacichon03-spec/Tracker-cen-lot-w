@@ -1,32 +1,13 @@
 # Raport cen lotów: Polska/Praga → Sri Lanka / Wietnam (powrót do Krakowa)
 
-Ostatnie sprawdzenie: **2026-12-21 02:11** (czas PL) · liczba sprawdzeń: 77 · od 2026-11-14
+Ostatnie sprawdzenie: **2026-12-21 15:58** (czas PL) · liczba sprawdzeń: 78 · od 2026-11-14
 
 ## TOP z ostatniego sprawdzenia
 
 | # | Cena | Trasa | Daty | Linie | Przesiadki |
 |---|---|---|---|---|---|
-| 1 | 3 651 PLN | WAW→CMB | 2027-03-04 ↔ 2027-03-24 (powrót do KRK) | Emirates | 1 |
-| 2 | 3 936 PLN | KRK→SGN | 2027-03-05 ↔ 2027-03-25 (powrót do KRK) | Emirates, flydubai | 1 |
-| 3 | 4 203 PLN | PRG→SGN | 2027-03-02 ↔ 2027-03-22 (powrót do KRK) | Emirates | 1 |
 
 ## Najtaniej teraz – osobno dla każdego kraju
-
-**sri_lanka** – najtaniej z Krakowa: —
-
-| Cena | Trasa | Daty | Linie | Przesiadki |
-|---|---|---|---|---|
-| 3 651 PLN | WAW→CMB | 2027-03-04 ↔ 2027-03-24 (powrót do KRK) | Emirates | 1 |
-| 4 392 PLN | PRG→CMB | 2027-03-05 ↔ 2027-03-25 (powrót do KRK) | Emirates | 1 |
-| 4 634 PLN | WAW→CMB | 2027-03-04 ↔ 2027-03-24 (powrót do KRK) | Emirates, flydubai | 1 |
-
-**wietnam** – najtaniej z Krakowa: 3 936 PLN
-
-| Cena | Trasa | Daty | Linie | Przesiadki |
-|---|---|---|---|---|
-| 3 936 PLN | KRK→SGN | 2027-03-05 ↔ 2027-03-25 (powrót do KRK) | Emirates, flydubai | 1 |
-| 4 203 PLN | PRG→SGN | 2027-03-02 ↔ 2027-03-22 (powrót do KRK) | Emirates | 1 |
-| 4 211 PLN | WAW→SGN | 2027-03-04 ↔ 2027-03-24 (powrót do KRK) | Emirates | 1 |
 
 ## 3 najniższe ceny każdego dnia (ostatnie 14 dni, ze wszystkich sprawdzeń)
 
