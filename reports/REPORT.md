@@ -1,32 +1,24 @@
 # Raport cen lotów: Polska/Praga → Sri Lanka / Wietnam (powrót do Krakowa)
 
-Ostatnie sprawdzenie: **2026-12-24 03:30** (czas PL) · liczba sprawdzeń: 85 · od 2026-11-14
+Ostatnie sprawdzenie: **2026-12-24 14:42** (czas PL) · liczba sprawdzeń: 86 · od 2026-11-14
 
 ## TOP z ostatniego sprawdzenia
 
 | # | Cena | Trasa | Daty | Linie | Przesiadki |
 |---|---|---|---|---|---|
-| 1 | 2 981 PLN | KRK→CMB | 2027-03-04 ↔ 2027-03-24 (powrót do KRK) | Air Arabia | 1 |
-| 2 | 2 985 PLN | KRK→CMB | 2027-03-04 ↔ 2027-03-24 (powrót do KRK) | Air Arabia | 1 |
-| 3 | 3 577 PLN | KRK→CMB | 2027-03-04 ↔ 2027-03-24 (powrót do KRK) | Lufthansa, SriLankan | 2 |
+| 1 | 5 040 PLN | WAW→SGN | 2027-02-22 ↔ 2027-03-14 (powrót do KRK) | Turkish Airlines | 1 |
+| 2 | 5 040 PLN | WAW→SGN | 2027-02-22 ↔ 2027-03-14 (powrót do KRK) | Turkish Airlines | 1 |
+| 3 | 5 092 PLN | WAW→SGN | 2027-02-22 ↔ 2027-03-14 (powrót do KRK) | Emirates | 1 |
 
 ## Najtaniej teraz – osobno dla każdego kraju
 
-**sri_lanka** – najtaniej z Krakowa: 2 981 PLN
+**wietnam** – najtaniej z Krakowa: —
 
 | Cena | Trasa | Daty | Linie | Przesiadki |
 |---|---|---|---|---|
-| 2 981 PLN | KRK→CMB | 2027-03-04 ↔ 2027-03-24 (powrót do KRK) | Air Arabia | 1 |
-| 2 985 PLN | KRK→CMB | 2027-03-04 ↔ 2027-03-24 (powrót do KRK) | Air Arabia | 1 |
-| 3 577 PLN | KRK→CMB | 2027-03-04 ↔ 2027-03-24 (powrót do KRK) | Lufthansa, SriLankan | 2 |
-
-**wietnam** – najtaniej z Krakowa: 3 925 PLN
-
-| Cena | Trasa | Daty | Linie | Przesiadki |
-|---|---|---|---|---|
-| 3 925 PLN | KRK→SGN | 2027-03-05 ↔ 2027-03-25 (powrót do KRK) | Emirates, flydubai | 1 |
-| 4 016 PLN | WAW→SGN | 2027-03-02 ↔ 2027-03-22 (powrót do KRK) | Emirates | 1 |
-| 4 016 PLN | WAW→SGN | 2027-03-02 ↔ 2027-03-22 (powrót do KRK) | Emirates, flydubai | 1 |
+| 5 040 PLN | WAW→SGN | 2027-02-22 ↔ 2027-03-14 (powrót do KRK) | Turkish Airlines | 1 |
+| 5 040 PLN | WAW→SGN | 2027-02-22 ↔ 2027-03-14 (powrót do KRK) | Turkish Airlines | 1 |
+| 5 092 PLN | WAW→SGN | 2027-02-22 ↔ 2027-03-14 (powrót do KRK) | Emirates | 1 |
 
 ## 3 najniższe ceny każdego dnia (ostatnie 14 dni, ze wszystkich sprawdzeń)
 
@@ -60,7 +52,7 @@ Ostatnie sprawdzenie: **2026-12-24 03:30** (czas PL) · liczba sprawdzeń: 85 ·
 | sri_lanka | 2027-03-04 ↔ 2027-03-24 | 2 981 PLN | 2 874 PLN | 2 972 PLN | -1 227 (-29%) | 2 981 PLN |
 | sri_lanka | 2027-03-05 ↔ 2027-03-25 | 3 757 PLN | 2 889 PLN | 2 995 PLN | +868 (+30%) | — |
 | wietnam | 2027-02-20 ↔ 2027-03-12 | 4 876 PLN | 4 082 PLN | 4 696 PLN | +313 (+7%) | 4 876 PLN |
-| wietnam | 2027-02-22 ↔ 2027-03-14 | 4 374 PLN | 3 759 PLN | 4 107 PLN | +336 (+8%) | 4 374 PLN |
+| wietnam | 2027-02-22 ↔ 2027-03-14 | 5 040 PLN | 3 759 PLN | 4 110 PLN | +1 002 (+25%) | — |
 | wietnam | 2027-02-24 ↔ 2027-03-16 | 4 042 PLN | 3 588 PLN | 3 972 PLN | +277 (+7%) | — |
 | wietnam | 2027-02-26 ↔ 2027-03-18 | 4 269 PLN | 4 109 PLN | 4 167 PLN | +135 (+3%) | 4 269 PLN |
 | wietnam | 2027-02-28 ↔ 2027-03-20 | 5 929 PLN | 3 798 PLN | 4 231 PLN | +2 130 (+56%) | — |
@@ -87,7 +79,7 @@ Ostatnie sprawdzenie: **2026-12-24 03:30** (czas PL) · liczba sprawdzeń: 85 ·
 | 09:00 | +2.7% | 17 |
 | 12:00 | +13.6% | 14 |
 | 13:00 | +32.0% | 20 |
-| 14:00 | +36.7% | 14 |
+| 14:00 | +35.8% | 15 |
 | 15:00 | +3.5% | 52 |
 | 16:00 | -0.1% | 66 |
 | 17:00 | -1.6% | 18 |
@@ -107,4 +99,4 @@ Ostatnie sprawdzenie: **2026-12-24 03:30** (czas PL) · liczba sprawdzeń: 85 ·
 | 77–83 | 3 675 PLN | 163 |
 | 70–76 | 3 943 PLN | 185 |
 | 63–69 | 4 117 PLN | 91 |
-| 56–62 | 4 236 PLN | 26 |
+| 56–62 | 4 266 PLN | 27 |
