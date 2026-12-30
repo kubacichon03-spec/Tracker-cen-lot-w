@@ -1,32 +1,24 @@
 # Raport cen lotów: Polska/Praga → Sri Lanka / Wietnam (powrót do Krakowa)
 
-Ostatnie sprawdzenie: **2026-12-30 03:39** (czas PL) · liczba sprawdzeń: 101 · od 2026-11-14
+Ostatnie sprawdzenie: **2026-12-30 15:07** (czas PL) · liczba sprawdzeń: 102 · od 2026-11-14
 
 ## TOP z ostatniego sprawdzenia
 
 | # | Cena | Trasa | Daty | Linie | Przesiadki |
 |---|---|---|---|---|---|
-| 1 | 2 814 PLN | KRK→CMB | 2027-02-20 ↔ 2027-03-12 (powrót do KRK) | Air Arabia | 1 |
-| 2 | 3 000 PLN | KRK→CMB | 2027-03-02 ↔ 2027-03-22 (powrót do KRK) | Air Arabia | 1 |
-| 3 | 3 013 PLN | KRK→CMB | 2027-03-05 ↔ 2027-03-25 (powrót do KRK) | Air Arabia | 1 |
+| 1 | 4 508 PLN | PRG→SGN | 2027-02-26 ↔ 2027-03-18 (powrót do KRK) | Emirates | 1 |
+| 2 | 5 333 PLN | PRG→SGN | 2027-02-26 ↔ 2027-03-18 (powrót do KRK) | Emirates, flydubai | 1 |
+| 3 | 5 592 PLN | PRG→SGN | 2027-02-26 ↔ 2027-03-18 (powrót do KRK) | Turkish Airlines | 1 |
 
 ## Najtaniej teraz – osobno dla każdego kraju
 
-**sri_lanka** – najtaniej z Krakowa: 2 814 PLN
+**wietnam** – najtaniej z Krakowa: —
 
 | Cena | Trasa | Daty | Linie | Przesiadki |
 |---|---|---|---|---|
-| 2 814 PLN | KRK→CMB | 2027-02-20 ↔ 2027-03-12 (powrót do KRK) | Air Arabia | 1 |
-| 3 000 PLN | KRK→CMB | 2027-03-02 ↔ 2027-03-22 (powrót do KRK) | Air Arabia | 1 |
-| 3 013 PLN | KRK→CMB | 2027-03-05 ↔ 2027-03-25 (powrót do KRK) | Air Arabia | 1 |
-
-**wietnam** – najtaniej z Krakowa: 4 190 PLN
-
-| Cena | Trasa | Daty | Linie | Przesiadki |
-|---|---|---|---|---|
-| 4 050 PLN | WAW→HAN | 2027-03-02 ↔ 2027-03-22 (powrót do KRK) | Turkish Airlines | 1 |
-| 4 190 PLN | KRK→SGN | 2027-02-24 ↔ 2027-03-16 (powrót do KRK) | Austrian, THAI | 2 |
-| 4 209 PLN | PRG→SGN | 2027-03-02 ↔ 2027-03-22 (powrót do KRK) | Emirates | 1 |
+| 4 508 PLN | PRG→SGN | 2027-02-26 ↔ 2027-03-18 (powrót do KRK) | Emirates | 1 |
+| 5 333 PLN | PRG→SGN | 2027-02-26 ↔ 2027-03-18 (powrót do KRK) | Emirates, flydubai | 1 |
+| 5 592 PLN | PRG→SGN | 2027-02-26 ↔ 2027-03-18 (powrót do KRK) | Turkish Airlines | 1 |
 
 ## 3 najniższe ceny każdego dnia (ostatnie 14 dni, ze wszystkich sprawdzeń)
 
@@ -62,7 +54,7 @@ Ostatnie sprawdzenie: **2026-12-30 03:39** (czas PL) · liczba sprawdzeń: 101 �
 | wietnam | 2027-02-20 ↔ 2027-03-12 | 4 852 PLN | 4 082 PLN | 4 699 PLN | +289 (+6%) | 4 852 PLN |
 | wietnam | 2027-02-22 ↔ 2027-03-14 | 4 457 PLN | 3 759 PLN | 4 126 PLN | +419 (+10%) | 4 457 PLN |
 | wietnam | 2027-02-24 ↔ 2027-03-16 | 4 190 PLN | 3 588 PLN | 3 978 PLN | +425 (+11%) | 4 190 PLN |
-| wietnam | 2027-02-26 ↔ 2027-03-18 | 4 339 PLN | 4 109 PLN | 4 166 PLN | +205 (+5%) | — |
+| wietnam | 2027-02-26 ↔ 2027-03-18 | 4 508 PLN | 4 109 PLN | 4 167 PLN | +374 (+9%) | — |
 | wietnam | 2027-02-28 ↔ 2027-03-20 | 4 886 PLN | 3 798 PLN | 4 269 PLN | +1 087 (+29%) | 4 886 PLN |
 | wietnam | 2027-03-02 ↔ 2027-03-22 | 4 050 PLN | 3 606 PLN | 3 998 PLN | +251 (+7%) | — |
 | wietnam | 2027-03-04 ↔ 2027-03-24 | 4 984 PLN | 3 779 PLN | 4 201 PLN | +1 205 (+32%) | — |
@@ -89,7 +81,7 @@ Ostatnie sprawdzenie: **2026-12-30 03:39** (czas PL) · liczba sprawdzeń: 101 �
 | 12:00 | +13.4% | 14 |
 | 13:00 | +31.8% | 20 |
 | 14:00 | +32.3% | 21 |
-| 15:00 | +6.9% | 60 |
+| 15:00 | +7.0% | 61 |
 | 16:00 | -0.3% | 66 |
 | 17:00 | -1.8% | 18 |
 | 19:00 | +15.8% | 38 |
@@ -108,5 +100,5 @@ Ostatnie sprawdzenie: **2026-12-30 03:39** (czas PL) · liczba sprawdzeń: 101 �
 | 77–83 | 3 675 PLN | 163 |
 | 70–76 | 3 926 PLN | 193 |
 | 63–69 | 4 146 PLN | 133 |
-| 56–62 | 4 366 PLN | 66 |
+| 56–62 | 4 368 PLN | 67 |
 | 49–55 | 4 745 PLN | 8 |
