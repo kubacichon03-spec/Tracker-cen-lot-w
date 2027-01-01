@@ -1,6 +1,6 @@
 # Raport cen lotów: Polska/Praga → Sri Lanka / Wietnam (powrót do Krakowa)
 
-Ostatnie sprawdzenie: **2026-12-31 15:21** (czas PL) · liczba sprawdzeń: 105 · od 2026-11-14
+Ostatnie sprawdzenie: **2027-01-01 03:41** (czas PL) · liczba sprawdzeń: 106 · od 2026-11-14
 
 ## TOP z ostatniego sprawdzenia
 
